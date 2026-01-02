@@ -1,0 +1,19 @@
+.TipCard {
+    background: #fff7ef;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.TipCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.TipTcon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 15px;
+}

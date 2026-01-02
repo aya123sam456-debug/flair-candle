@@ -1,0 +1,25 @@
+.course-image {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.course-text, .why-text {
+    font-size: 1.1rem;
+    color: #6a594f;
+    line-height: 1.8;
+}
+
+.register-btn {
+    background: #c69c6d;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #a87c4f;
+}

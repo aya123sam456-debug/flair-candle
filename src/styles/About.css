@@ -1,0 +1,33 @@
+/* HERO */
+.hero-section {
+    background-color: #fff6f0;
+}
+
+.hero-image {
+    max-width: 330px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.hero-text {
+    line-height: 1.8;
+    font-size: 1.2rem;
+}
+
+/* PRODUCT CAROUSEL */
+.carousel-image {
+    max-width: 250px;
+    border-radius: 20px;
+}
+
+/* WHY CARDS */
+.candle-card {
+    background-color: #fff7ef;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.candle-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+}

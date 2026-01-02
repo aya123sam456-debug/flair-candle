@@ -1,0 +1,53 @@
+.register-page {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #6b5e55;
+}
+
+.register-info {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.register-form-container {
+    background: #fff7ef;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    max-width: 500px;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 12px;
+    color: #7b6b60;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-top: 5px;
+}
+
+.submit-btn {
+    background: #c69c6d;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 25px;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #a87c4f;
+}
+.success-msg {
+  color: #4e3b2f;
+  background: #ffe9d6;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}

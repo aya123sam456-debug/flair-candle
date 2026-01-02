@@ -1,0 +1,19 @@
+.scent-card {
+    background: #fffaf4;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.scent-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.scent-img {
+    width: 120px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
